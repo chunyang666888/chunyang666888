@@ -18,7 +18,7 @@
 | Project | Build | What it shows | Stack |
 |---------|-------|---------------|-------|
 | [realtime-quote-monitor](https://github.com/chunyang666888/realtime-quote-monitor) | ![tests](https://github.com/chunyang666888/realtime-quote-monitor/actions/workflows/ci.yml/badge.svg) | Auto-watch quote monitor & rule-based alert engine (price cross / % change / volume spike / MA cross) | Python · asyncio |
-| [technical-analysis-lib](https://github.com/chunyang666888/technical-analysis-lib) | ![tests](https://github.com/chunyang666888/technical-analysis-lib/actions/workflows/ci.yml/badge.svg) | 9 technical indicators (SMA/EMA/MACD/RSI/Stochastic/KDJ/Bollinger/ATR/OBV) with pytest | Python · numpy |
+| [technical-analysis-lib](https://github.com/chunyang666888/technical-analysis-lib) | ![tests](https://github.com/chunyang666888/technical-analysis-lib/actions/workflows/ci.yml/badge.svg) | 11 technical indicators (SMA/EMA/MACD/RSI/Stochastic/KDJ/Bollinger/ATR/OBV/VWAP/Williams %R) with pytest | Python · numpy |
 | [stock-screener](https://github.com/chunyang666888/stock-screener) | ![tests](https://github.com/chunyang666888/stock-screener/actions/workflows/ci.yml/badge.svg) | Composable A-share factor screener: fundamental + technical filters, scoring & ranking | Python |
 | [portfolio-analytics](https://github.com/chunyang666888/portfolio-analytics) | ![tests](https://github.com/chunyang666888/portfolio-analytics/actions/workflows/ci.yml/badge.svg) | Risk stats, correlation/β/VaR/CVaR, mean-variance optimizer & efficient frontier | Python · numpy |
 | [quant-backtest-engine](https://github.com/chunyang666888/quant-backtest-engine) | ![tests](https://github.com/chunyang666888/quant-backtest-engine/actions/workflows/ci.yml/badge.svg) | Event-driven backtester: strategy → broker → portfolio, with Sharpe/Sortino/MaxDD | Python · numpy · pytest |
@@ -26,6 +26,9 @@
 | [stock-sentiment](https://github.com/chunyang666888/stock-sentiment) | ![smoke](https://github.com/chunyang666888/stock-sentiment/actions/workflows/ci.yml/badge.svg) | Dependency-free Chinese financial sentiment scorer: lexicon, aggregation, bullish/bearish signal | Python |
 | [securities-research-kit](https://github.com/chunyang666888/securities-research-kit) | ![tests](https://github.com/chunyang666888/securities-research-kit/actions/workflows/ci.yml/badge.svg) | **传统证券研究工具箱**：财报指标 / 行业研究框架 / DCF·可比估值 / 投顾晨报收评生成 | Python |
 | [trading-journal](https://github.com/chunyang666888/trading-journal) | ![tests](https://github.com/chunyang666888/trading-journal/actions/workflows/ci.yml/badge.svg) | **交易员日志与复盘**：盈亏统计（胜率/盈亏比/期望值）+ 失误归因 | Python |
+| [option-greeks-dashboard](https://github.com/chunyang666888/option-greeks-dashboard) | ![tests](https://github.com/chunyang666888/option-greeks-dashboard/actions/workflows/ci.yml/badge.svg) | Black-Scholes 定价、全套 Greeks 与隐含波动率校准；可选 Plotly 交互仪表盘 | Python · numpy |
+| [cn-market-data](https://github.com/chunyang666888/cn-market-data) | ![tests](https://github.com/chunyang666888/cn-market-data/actions/workflows/ci.yml/badge.svg) | A 股日线数据加载器：akshare（可选）+ 本地样例 CSV 离线回退 | Python |
+| [quant-interview-prep](https://github.com/chunyang666888/quant-interview-prep) | ![tests](https://github.com/chunyang666888/quant-interview-prep/actions/workflows/ci.yml/badge.svg) | 量化/交易面试真题解答：概率期望、脑筋急转弯、从零实现算法 | Python |
 
 ## 💡 What I do
 
